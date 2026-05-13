@@ -1,0 +1,26 @@
+file format : IDRISI Raster A.1
+file title  : Window from LT51340361992216BJC01_B1 c: 1323 r: 1779 to c: 4023 r: 3178
+data type   : byte
+file type   : binary
+columns     : 2701
+rows        : 1400
+ref. system : utm-47n
+ref. units  : m
+unit dist.  : 1.0000000
+min. X      : 321975.0000000
+max. X      : 403005.0000000
+min. Y      : 3844245.0000000
+max. Y      : 3886245.0000000
+pos'n error : unknown
+resolution  : 30
+min. value  : 40
+max. value  : 255
+display min : 40
+display max : 255
+value units : meters
+value error : unknown
+flag value  : none
+flag def'n  : none
+legend cats : 0
+lineage     : This file was created by the WINDOW module with the command line:
+lineage     : D:\Xiaoyang Kong\Courses\Intro to RS\Final\Data\Data\LT51340361992216BJC01_B1.rst*D:\XIAOYANG KONG\COURSES\INTRO TO RS\FINAL\DATA\DATA\STUDYAREA1992216BJC01_B1.rst*2*321975*3886245*403005*3844245*0
